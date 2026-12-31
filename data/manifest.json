@@ -1,1 +1,166 @@
-{"version":"2026-12-31","generatedAt":"2026-12-31T23:18:46+08:00","dataCoverageThrough":"2026-12-30","files":{"Lives":{"file":"lives.json","bytes":402552,"gzipBytes":71569,"sha256":"e2c4f0f6eed22067","records":804},"People":{"file":"people.json","bytes":3031,"gzipBytes":713,"sha256":"1f09ba71be1ed9be","records":24},"LivePeople":{"file":"livePeople.json","bytes":259661,"gzipBytes":11069,"sha256":"52b72883915c9360","records":2132},"Timeline":{"file":"timeline.json","bytes":1514656,"gzipBytes":275843,"sha256":"b9743455b8e14b43","records":6816},"TimelineTags":{"file":"timelineTags.json","bytes":15273,"gzipBytes":1500,"sha256":"df7a409e2dcdc09f","records":399},"PersonFacts":{"file":"personFacts.json","bytes":35902,"gzipBytes":4689,"sha256":"e05a4b750a0b2439","records":188},"PersonHistory":{"file":"personHistory.json","bytes":9593,"gzipBytes":1067,"sha256":"f2818fb2816f0608","records":32},"Quotes":{"file":"quotes.json","bytes":88259,"gzipBytes":16925,"sha256":"0d6959b67e4a5337","records":369},"Milestones":{"file":"milestones.json","bytes":7150,"gzipBytes":1086,"sha256":"f8cdcf78e56a135d","records":31},"Merch":{"file":"merch.json","bytes":28364,"gzipBytes":3350,"sha256":"cda54803b85d4c12","records":66},"MerchPeople":{"file":"merchPeople.json","bytes":8845,"gzipBytes":497,"sha256":"a892b6d91e31578d","records":121},"Sources":{"file":"sources.json","bytes":873439,"gzipBytes":175241,"sha256":"2be0ec278210fe1e","records":3886},"SourceLinks":{"file":"sourceLinks.json","bytes":334194,"gzipBytes":33962,"sha256":"36eaa000f78b53d4","records":4305},"AboutLinks":{"file":"aboutLinks.json","bytes":15774,"gzipBytes":3526,"sha256":"f4e283e3e3bfc911","records":76},"Questions":{"file":"questions.json","bytes":5483,"gzipBytes":2565,"sha256":"30ae54304c741c9d","records":11},"Contents":{"file":"contents.json","bytes":167674,"gzipBytes":21221,"sha256":"38e7e19ab37332a4","records":872},"ContentRelations":{"file":"contentRelations.json","bytes":243335,"gzipBytes":24006,"sha256":"76fc6639bf2013c9","records":1611},"Images":{"file":"images.json","bytes":134011,"gzipBytes":8498,"sha256":"7ff5e284704cf656","records":168},"Series":{"file":"series.json","bytes":7092,"gzipBytes":1385,"sha256":"89f868bf2d406f20","records":69},"SeriesLives":{"file":"seriesLives.json","bytes":18364,"gzipBytes":1586,"sha256":"119d0f38a633f3c4","records":333},"Notices":{"file":"notices.json","bytes":341,"gzipBytes":325,"sha256":"a8da9e22c9ef6c74","records":1},"settings":{"file":"settings.json","bytes":2198,"gzipBytes":957,"sha256":"6be81d472269acf6"},"manifest":{"file":"manifest.json","bytes":2630,"gzipBytes":907,"sha256":"4f723abd205d0ad4"}}}
+{
+ "version": "2027-01-01",
+ "generatedAt": "2027-01-01T01:55:34+08:00",
+ "dataCoverageThrough": "2027-01-01",
+ "files": {
+  "Lives": {
+   "file": "lives.json",
+   "bytes": 464243,
+   "gzipBytes": 72839,
+   "sha256": "0486cb59d9231a95",
+   "records": 805
+  },
+  "People": {
+   "file": "people.json",
+   "bytes": 3031,
+   "gzipBytes": 713,
+   "sha256": "1f09ba71be1ed9be",
+   "records": 24
+  },
+  "LivePeople": {
+   "file": "livePeople.json",
+   "bytes": 310986,
+   "gzipBytes": 11180,
+   "sha256": "a1d4cba0133cc683",
+   "records": 2133
+  },
+  "Timeline": {
+   "file": "timeline.json",
+   "bytes": 1514656,
+   "gzipBytes": 275843,
+   "sha256": "b9743455b8e14b43",
+   "records": 6816
+  },
+  "TimelineTags": {
+   "file": "timelineTags.json",
+   "bytes": 15273,
+   "gzipBytes": 1500,
+   "sha256": "df7a409e2dcdc09f",
+   "records": 399
+  },
+  "PersonFacts": {
+   "file": "personFacts.json",
+   "bytes": 35902,
+   "gzipBytes": 4689,
+   "sha256": "e05a4b750a0b2439",
+   "records": 188
+  },
+  "PersonHistory": {
+   "file": "personHistory.json",
+   "bytes": 9593,
+   "gzipBytes": 1067,
+   "sha256": "f2818fb2816f0608",
+   "records": 32
+  },
+  "Quotes": {
+   "file": "quotes.json",
+   "bytes": 88259,
+   "gzipBytes": 16925,
+   "sha256": "0d6959b67e4a5337",
+   "records": 369
+  },
+  "Milestones": {
+   "file": "milestones.json",
+   "bytes": 7150,
+   "gzipBytes": 1086,
+   "sha256": "f8cdcf78e56a135d",
+   "records": 31
+  },
+  "Merch": {
+   "file": "merch.json",
+   "bytes": 28364,
+   "gzipBytes": 3350,
+   "sha256": "cda54803b85d4c12",
+   "records": 66
+  },
+  "MerchPeople": {
+   "file": "merchPeople.json",
+   "bytes": 8845,
+   "gzipBytes": 497,
+   "sha256": "a892b6d91e31578d",
+   "records": 121
+  },
+  "Sources": {
+   "file": "sources.json",
+   "bytes": 873439,
+   "gzipBytes": 175241,
+   "sha256": "2be0ec278210fe1e",
+   "records": 3886
+  },
+  "SourceLinks": {
+   "file": "sourceLinks.json",
+   "bytes": 334194,
+   "gzipBytes": 33962,
+   "sha256": "36eaa000f78b53d4",
+   "records": 4305
+  },
+  "AboutLinks": {
+   "file": "aboutLinks.json",
+   "bytes": 15774,
+   "gzipBytes": 3526,
+   "sha256": "f4e283e3e3bfc911",
+   "records": 76
+  },
+  "Questions": {
+   "file": "questions.json",
+   "bytes": 5483,
+   "gzipBytes": 2565,
+   "sha256": "30ae54304c741c9d",
+   "records": 11
+  },
+  "Contents": {
+   "file": "contents.json",
+   "bytes": 167674,
+   "gzipBytes": 21221,
+   "sha256": "38e7e19ab37332a4",
+   "records": 872
+  },
+  "ContentRelations": {
+   "file": "contentRelations.json",
+   "bytes": 243335,
+   "gzipBytes": 24006,
+   "sha256": "76fc6639bf2013c9",
+   "records": 1611
+  },
+  "Images": {
+   "file": "images.json",
+   "bytes": 134011,
+   "gzipBytes": 8498,
+   "sha256": "7ff5e284704cf656",
+   "records": 168
+  },
+  "Series": {
+   "file": "series.json",
+   "bytes": 7092,
+   "gzipBytes": 1385,
+   "sha256": "89f868bf2d406f20",
+   "records": 69
+  },
+  "SeriesLives": {
+   "file": "seriesLives.json",
+   "bytes": 18364,
+   "gzipBytes": 1586,
+   "sha256": "119d0f38a633f3c4",
+   "records": 333
+  },
+  "Notices": {
+   "file": "notices.json",
+   "bytes": 341,
+   "gzipBytes": 325,
+   "sha256": "a8da9e22c9ef6c74",
+   "records": 1
+  },
+  "settings": {
+   "file": "settings.json",
+   "bytes": 3324,
+   "gzipBytes": 1026,
+   "sha256": "ae7e0d792e2f8fa6"
+  },
+  "manifest": {
+   "file": "manifest.json",
+   "bytes": 2630,
+   "gzipBytes": 907,
+   "sha256": "4f723abd205d0ad4"
+  }
+ }
+}
