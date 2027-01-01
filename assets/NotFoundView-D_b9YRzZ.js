@@ -1,0 +1,1 @@
+import{_ as r,c as s,d as t,h as o,u as a,p as l,F as u,m as d,b as m}from"./index-sQxZNTr5.js";const p={};function f(i,e){const n=d("RouterLink");return m(),s(u,null,[e[2]||(e[2]=t("h1",null,"找不到這個頁面",-1)),t("p",null,[e[1]||(e[1]=o("網址可能打錯了。",-1)),a(n,{to:"/"},{default:l(()=>[...e[0]||(e[0]=[o("回到資料庫",-1)])]),_:1})])],64)}const _=r(p,[["render",f]]);export{_ as default};
