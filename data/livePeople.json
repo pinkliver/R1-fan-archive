@@ -14929,5 +14929,19 @@
   "appearanceType": "直播出現",
   "originalSymbol": null,
   "notes": "使用者提供（2027-01-01）"
+ },
+ {
+  "liveId": "L806",
+  "personId": "R002",
+  "appearanceType": "聊天室出現",
+  "originalSymbol": null,
+  "notes": "使用者提供（2027-01-02）"
+ },
+ {
+  "liveId": "L807",
+  "personId": "R001",
+  "appearanceType": "直播出現",
+  "originalSymbol": null,
+  "notes": "使用者提供（2027-01-02）"
  }
 ]

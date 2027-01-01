@@ -16098,5 +16098,25 @@
   "hostChannel": null,
   "notes": "2027-01-01 使用者新增",
   "durationSeconds": null
+ },
+ {
+  "liveId": "L807",
+  "oldNumber": null,
+  "sourceSheet": "使用者新增",
+  "title": "【主題雜談】附錄：大家的新年願望【厭世醫師阿萬】",
+  "date": "2027-01-01",
+  "status": "已播出",
+  "platform": "YouTube",
+  "platformVideoId": "hfHREl8sCNg",
+  "url": "https://www.youtube.com/live/hfHREl8sCNg",
+  "mainType": "雜談",
+  "subType": null,
+  "subType2": null,
+  "subType3": null,
+  "participationType": null,
+  "partner": null,
+  "hostChannel": null,
+  "notes": "2027-01-02 使用者新增",
+  "durationSeconds": null
  }
 ]
