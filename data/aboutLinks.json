@@ -82,7 +82,7 @@
   {
     "linkId": "A012",
     "category": "非官方 Discord",
-    "title": "粉肝倶樂部 非官方粉絲Discord群（已關閉）",
+    "title": "粉肝俱樂部 非官方粉絲Discord群（已關閉）",
     "url": null,
     "isOfficial": false,
     "notes": null,
@@ -137,7 +137,7 @@
     "isOfficial": false,
     "notes": null,
     "isVisible": true,
-    "credits": null
+    "credits": "[{\"role\": \"製作者\", \"name\": \"肝村粉肝\", \"url\": null}]"
   },
   {
     "linkId": "A018",
