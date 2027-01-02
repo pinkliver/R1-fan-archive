@@ -1,762 +1,762 @@
 [
-  {
-    "linkId": "A003",
-    "category": "官方帳號",
-    "title": "厭世醫師阿萬 X",
-    "url": "https://x.com/drlifesucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A004",
-    "category": "官方 Tag",
-    "title": "#厭世阿萬",
-    "url": null,
-    "isOfficial": true,
-    "notes": "一般心得與萬用Tag：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A005",
-    "category": "非官方 Tag",
-    "title": "肝村下水道",
-    "url": null,
-    "isOfficial": false,
-    "notes": "CP創作tag（勿和官方混用）",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A007",
-    "category": "官方帳號",
-    "title": "厭世醫師阿萬 藍天",
-    "url": "https://bsky.app/profile/drlifesucks.bsky.social",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A008",
-    "category": "官方 Tag",
-    "title": "#吃喝萬樂",
-    "url": null,
-    "isOfficial": true,
-    "notes": "生活與周邊照片分享Tag：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A009",
-    "category": "非官方網站",
-    "title": "厭世醫師阿萬 | 虛擬Youtuber Wiki | Fandom",
-    "url": "https://virtualyoutuber.fandom.com/zh-tw/wiki/%E5%8E%AD%E4%B8%96%E9%86%AB%E5%B8%AB%E9%98%BF%E8%90%AC",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A010",
-    "category": "官方帳號",
-    "title": "住院醫師厭世專線 IG",
-    "url": "https://www.instagram.com/dr_lifesucks?igsh=NHZydzczcXB1aGx4",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A011",
-    "category": "官方 Tag",
-    "title": "#阿萬人迷",
-    "url": null,
-    "isOfficial": true,
-    "notes": "二創作品Art Tag(跟阿萬相關)",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A012",
-    "category": "非官方 Discord",
-    "title": "粉肝俱樂部 非官方粉絲Discord群（已關閉）",
-    "url": null,
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A013",
-    "category": "非官方整理",
-    "title": "卍宇宙星雲（阿萬衍生角色筆記）",
-    "url": "https://docs.google.com/spreadsheets/d/1DiPlWp7XUKeBUD45MX7ufP1o9mHem2y7tJa3uVXBFwI/edit?gid=727417929",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A014",
-    "category": "官方帳號",
-    "title": "阿萬的日常醫學小知識 IG",
-    "url": "https://www.instagram.com/dr_r1sucks?igsh=NWx0dTVqN3FsaGxk",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A015",
-    "category": "官方 Tag",
-    "title": "#no萬here",
-    "url": null,
-    "isOfficial": true,
-    "notes": "二創作品Art Tag(跟動物朋友相關)",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A016",
-    "category": "非官方 Discord",
-    "title": "粉肝休閒中心 非官方粉絲Discord群（新的）",
-    "url": null,
-    "isOfficial": false,
-    "notes": "待確認：需徵得群主同意才能上連結，先不放連結",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A017",
-    "category": "非官方整理",
-    "title": "萬家箱口袋名單",
-    "url": "https://maps.app.goo.gl/37P5qSXEVAnZYUfd6?g_st=i",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作者\", \"name\": \"肝村粉肝\", \"url\": null}]"
-  },
-  {
-    "linkId": "A018",
-    "category": "官方帳號",
-    "title": "阿萬的日常醫學小知識 threads",
-    "url": "https://www.threads.com/@dr_r1sucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A019",
-    "category": "官方 Tag",
-    "title": "#萬人迷因",
-    "url": null,
-    "isOfficial": true,
-    "notes": "迷因相關Tag：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A020",
-    "category": "非官方整理",
-    "title": "BGM整理集中串",
-    "url": "https://www.plurk.com/p/3h5ms3awgg",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A021",
-    "category": "官方帳號",
-    "title": "住院醫師厭世專線 FB",
-    "url": "https://www.facebook.com/twResidencyMeme",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A022",
-    "category": "官方 Tag",
-    "title": "#烤肉萬家香",
-    "url": null,
-    "isOfficial": true,
-    "notes": "精華剪輯相關Tag：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A023",
-    "category": "非官方 Discord",
-    "title": "粉肝知識分享會",
-    "url": null,
-    "isOfficial": false,
-    "notes": "原始註解：是放群主原貼文",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A024",
-    "category": "非官方整理",
-    "title": "衛教單元整理",
-    "url": "https://www.plurk.com/p/3iu4wdc0hn",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A025",
-    "category": "官方帳號",
-    "title": "阿萬 噗浪",
-    "url": "https://www.plurk.com/u/drlifesucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A028",
-    "category": "官方帳號",
-    "title": "厭世醫師阿萬 Doctor R1 ch. ╴Youtube頻道",
-    "url": "https://www.youtube.com/@Dr.lifesucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A029",
-    "category": "官方 Tag",
-    "title": "#萬惡淵藪（18禁或敏感內容）",
-    "url": null,
-    "isOfficial": true,
-    "notes": "NSFW：NSFW：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A030",
-    "category": "非官方 Discord（地區性）",
-    "title": "非官方北部涼拌粉肝",
-    "url": null,
-    "isOfficial": false,
-    "notes": "原始註解：是放群主原貼文",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A031",
-    "category": "非官方音效板",
-    "title": "音效板製作者",
-    "url": "https://x.com/nanbuchimaki/status/1970925046366687236",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A032",
-    "category": "官方帳號",
-    "title": "阿萬與動物朋友的 twitch VOD ╴Youtube副頻道",
-    "url": "https://www.youtube.com/@R1TwitchVOD",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A033",
-    "category": "非官方 Discord（地區性）",
-    "title": "南部非官方粉肝俱樂部",
-    "url": null,
-    "isOfficial": false,
-    "notes": "待確認：需徵得群主同意才能上連結，先不放連結",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A034",
-    "category": "非官方音效板",
-    "title": "阿萬與動物朋友按鈕 音效板初版",
-    "url": "https://soundboard-by-pinklivers.wasmer.app/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A035",
-    "category": "官方帳號",
-    "title": "厭世醫師阿萬 圖奇頻道",
-    "url": "https://www.twitch.tv/drlifesucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A036",
-    "category": "非官方 Discord（地區性）",
-    "title": "中部肝揪團",
-    "url": null,
-    "isOfficial": false,
-    "notes": "原始註解：是放群主原貼文",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A037",
-    "category": "非官方音效板",
-    "title": "阿萬與動物朋友按鈕 音效板正式1.0",
-    "url": "https://pinkdoggy.github.io/soundboard/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A040",
-    "category": "官方網站",
-    "title": "Marshmallow 匿名棉花糖信箱",
-    "url": "https://marshmallow-qa.com/drlifesucks",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A041",
-    "category": "官方活動 Tag",
-    "title": "#邁哥看病啦",
-    "url": null,
-    "isOfficial": true,
-    "notes": "阿邁娃娃受傷(被迫害)紀錄：（新TAG）",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A042",
-    "category": "非官方 Discord（CP向）",
-    "title": "🐶🍊肝的同樂會",
-    "url": null,
-    "isOfficial": false,
-    "notes": "狗萬：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A044",
-    "category": "官方網站",
-    "title": "αβ世界資料庫",
-    "url": "https://www.drlifesucks.com/",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A045",
-    "category": "官方活動 Tag",
-    "title": "#邁哥受傷啦",
-    "url": null,
-    "isOfficial": true,
-    "notes": "阿邁娃娃受傷(被迫害)紀錄：（舊TAG）",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A046",
-    "category": "非官方 Discord（CP向）",
-    "title": "萬家箱-萬狗only",
-    "url": null,
-    "isOfficial": false,
-    "notes": "萬狗：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A047",
-    "category": "官方X貼文",
-    "title": "阿萬跟動物朋友的比例尺",
-    "url": "https://x.com/drlifesucks/status/1702301640320266624",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A048",
-    "category": "官方活動 Tag",
-    "title": "#已紡萬衣還是上個tag",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2.0新衣裝預測：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A049",
-    "category": "非官方 Discord（CP向）",
-    "title": "我才沒有喜歡ㄨㄨ",
-    "url": null,
-    "isOfficial": false,
-    "notes": "瓦萬瓦：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A051",
-    "category": "官方活動 Tag",
-    "title": "#萬衣是真的怎麼辦",
-    "url": null,
-    "isOfficial": true,
-    "notes": "3.0新衣裝預測：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A052",
-    "category": "非官方 Discord（CP向）",
-    "title": "你好我吃一口🥢",
-    "url": null,
-    "isOfficial": false,
-    "notes": "豹萬豹：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A054",
-    "category": "官方X貼文",
-    "title": "線上問診定義",
-    "url": "https://x.com/drlifesucks/status/1972279585418227977?s=46",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A055",
-    "category": "非官方 Discord（CP向）",
-    "title": "🦭在一起 甜的咪咪🐱",
-    "url": null,
-    "isOfficial": false,
-    "notes": "豹貓豹：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A056",
-    "category": "非官方遊戲",
-    "title": "阿萬與動物朋友 2048",
-    "url": "https://www.cesoid.com/2048?theme=QYcTTBAiGhzzHvCs",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"美術\", \"name\": \"是人\", \"url\": \"https://x.com/litigant2111\"}]"
-  },
-  {
-    "linkId": "A057",
-    "category": "官方生日 Tag",
-    "title": "#萬生節快樂2023",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2023年： 對應生日直播：L032",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A058",
-    "category": "非官方 Discord（CP向）",
-    "title": "剝橘子皮，喝橘子汁！",
-    "url": null,
-    "isOfficial": false,
-    "notes": "萬總受：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A059",
-    "category": "非官方遊戲",
-    "title": "蔬果遊戲",
-    "url": "https://nikaworx.com/R1HBD2026/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/nikaworx\"}, {\"role\": \"ED繪製\", \"name\": \"櫻散\", \"url\": \"https://x.com/20011029amanda\"}]"
-  },
-  {
-    "linkId": "A060",
-    "category": "官方生日 Tag",
-    "title": "#萬Der4Day2024",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2024年： 對應生日直播：L164",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A061",
-    "category": "官方生日 Tag",
-    "title": "#萬direction2024",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2024年： 對應生日直播：L164",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A063",
-    "category": "非官方遊戲",
-    "title": "三消遊戲",
-    "url": "https://nikaworx.com/R1Park/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/NikaPinkLiver/status/2090445377292079140\"}]"
-  },
-  {
-    "linkId": "A064",
-    "category": "官方生日 Tag",
-    "title": "#萬用生日卡2025",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2025年： 對應生日直播：L375",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A065",
-    "category": "官方活動 Tag",
-    "title": "#萬LightLinkCoffee",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2025年：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A066",
-    "category": "非官方 Discord（CP向）",
-    "title": "可愛教主萌萌的在右邊貓貓叫",
-    "url": null,
-    "isOfficial": false,
-    "notes": "貓總受：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A067",
-    "category": "非官方遊戲",
-    "title": "Matsuko吃到飽",
-    "url": "https://matsuko-food.vercel.app/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作、美術\", \"name\": \"庚\", \"url\": \"https://x.com/cj63936/status/2090740706755387829\"}]"
-  },
-  {
-    "linkId": "A068",
-    "category": "官方帳號",
-    "title": "Dr.Matsuko IG",
-    "url": "https://www.instagram.com/dr.matsuko/",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A069",
-    "category": "官方生日 Tag",
-    "title": "#萬用生日卡2026",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2026年： 對應生日直播：L612",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A070",
-    "category": "官方活動 Tag",
-    "title": "#萬LightLinkCoffee",
-    "url": null,
-    "isOfficial": true,
-    "notes": "2026年：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A071",
-    "category": "非官方 Discord（CP向）",
-    "title": "👻鬼王天下左群",
-    "url": null,
-    "isOfficial": false,
-    "notes": "瓦總攻：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A072",
-    "category": "非官方遊戲",
-    "title": "萬家箱版本「略老DOKU」",
-    "url": "https://lueolao-doku.pages.dev/",
-    "isOfficial": false,
-    "notes": null,
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作\", \"name\": \"泡\", \"url\": \"https://www.plurk.com/p/3jer1c0qrc\"}, {\"role\": \"插圖\", \"name\": \"律明\", \"url\": null}]"
-  },
-  {
-    "linkId": "A073",
-    "category": "官方帳號",
-    "title": "Dr.Matsuko threads",
-    "url": "https://www.threads.com/@dr.matsuko",
-    "isOfficial": true,
-    "notes": null,
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A074",
-    "category": "非官方 Discord（CP向）",
-    "title": "鬼王降臨👑",
-    "url": null,
-    "isOfficial": false,
-    "notes": "瓦總攻：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A075",
-    "category": "官方生日 Tag",
-    "title": "#最棒的Matsuko",
-    "url": null,
-    "isOfficial": true,
-    "notes": "Matsuko，2025年08月25日： 對應生日直播：L459",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A076",
-    "category": "官方生日 Tag",
-    "title": "#我們的豹誕日",
-    "url": null,
-    "isOfficial": true,
-    "notes": "豹子頭，2025年09月12日： 對應生日直播：L477",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A078",
-    "category": "官方生日 Tag",
-    "title": "#真的有必要對瓦哈那麼好嗎",
-    "url": null,
-    "isOfficial": true,
-    "notes": "瓦哈，2025年12月21日： 對應生日直播：L550",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A079",
-    "category": "非官方 Discord（CB向）",
-    "title": "三兄弟必有粉肝隨",
-    "url": null,
-    "isOfficial": false,
-    "notes": "雞瓦貓三兄弟：",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A080",
-    "category": "官方生日 Tag",
-    "title": "#這是什麼day喵嗚",
-    "url": null,
-    "isOfficial": true,
-    "notes": "貓下去，2026年02月28日： 對應生日直播：L588",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A081",
-    "category": "官方生日 Tag",
-    "title": "#金牌獒成pro辛苦了讚生日快樂2026",
-    "url": null,
-    "isOfficial": true,
-    "notes": "Matsuko，2026年08月25日： 對應生日直播：L717",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A082",
-    "category": "官方生日 Tag",
-    "title": "#豹告經理我生日2026",
-    "url": null,
-    "isOfficial": true,
-    "notes": "豹子頭，2026年09月12日： 對應生日直播：L728",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A083",
-    "category": "官方生日 Tag",
-    "title": "#2026滿分男但是瓦哈",
-    "url": null,
-    "isOfficial": true,
-    "notes": "瓦哈，2026年12月21日： 對應生日直播：L787",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A084",
-    "category": "社群規範",
-    "title": "官方與社群規範重點資訊更新",
-    "url": "https://www.youtube.com/live/rLHljuYMbm0",
-    "isOfficial": true,
-    "notes": "對應直播：L492（2025-09-26）；2026-12-16 使用者指定新增小標，置於官方 Tag 上方",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A085",
-    "category": "非官方遊戲",
-    "title": "天外騎雞",
-    "url": "https://nikaworx.com/fanart/DGUP/",
-    "isOfficial": false,
-    "notes": "2026-12-22 使用者新增",
-    "isVisible": true,
-    "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/NikaPinkLiver/status/2135342060400230602\"}]"
-  },
-  {
-    "linkId": "A086",
-    "category": "社群規範",
-    "title": "【社群規範補充說明】2026年11月",
-    "url": "https://x.com/drlifesucks/status/2118721971127021990",
-    "isOfficial": true,
-    "notes": "2026-12-24 使用者指定新增",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A087",
-    "category": "社群規範",
-    "title": "社群規範說明",
-    "url": "https://www.youtube.com/watch?v=zQ2OoufsALo&t=898s",
-    "isOfficial": true,
-    "notes": "對應直播：L762（2026-11-08《異病偵探》EP1）14:58 社群規範說明；社群規範第二個直播",
-    "isVisible": true,
-    "credits": null
-  },
-  {
-    "linkId": "A088",
-    "category": "官方 Tag",
-    "title": "#豹娃看病啦",
-    "url": null,
-    "isOfficial": true,
-    "notes": "豹娃受傷(被迫害)紀錄",
-    "isVisible": true,
-    "credits": null
-  }
+ {
+  "linkId": "A003",
+  "category": "官方帳號",
+  "title": "厭世醫師阿萬 X",
+  "url": "https://x.com/drlifesucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A004",
+  "category": "官方 Tag",
+  "title": "#厭世阿萬",
+  "url": null,
+  "isOfficial": true,
+  "notes": "一般心得與萬用Tag：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A005",
+  "category": "非官方 Tag",
+  "title": "肝村下水道",
+  "url": null,
+  "isOfficial": false,
+  "notes": "CP創作tag（勿和官方混用）",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A007",
+  "category": "官方帳號",
+  "title": "厭世醫師阿萬 藍天",
+  "url": "https://bsky.app/profile/drlifesucks.bsky.social",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A008",
+  "category": "官方 Tag",
+  "title": "#吃喝萬樂",
+  "url": null,
+  "isOfficial": true,
+  "notes": "生活與周邊照片分享Tag：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A009",
+  "category": "非官方網站",
+  "title": "厭世醫師阿萬 | 虛擬Youtuber Wiki | Fandom",
+  "url": "https://virtualyoutuber.fandom.com/zh-tw/wiki/%E5%8E%AD%E4%B8%96%E9%86%AB%E5%B8%AB%E9%98%BF%E8%90%AC",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A010",
+  "category": "官方帳號",
+  "title": "住院醫師厭世專線 IG",
+  "url": "https://www.instagram.com/dr_lifesucks?igsh=NHZydzczcXB1aGx4",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A011",
+  "category": "官方 Tag",
+  "title": "#阿萬人迷",
+  "url": null,
+  "isOfficial": true,
+  "notes": "二創作品Art Tag(跟阿萬相關)",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A012",
+  "category": "非官方 Discord",
+  "title": "粉肝俱樂部 非官方粉絲Discord群（已關閉）",
+  "url": null,
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A013",
+  "category": "非官方整理",
+  "title": "卍宇宙星雲（阿萬衍生角色筆記）",
+  "url": "https://docs.google.com/spreadsheets/d/1DiPlWp7XUKeBUD45MX7ufP1o9mHem2y7tJa3uVXBFwI/edit?gid=727417929",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A014",
+  "category": "官方帳號",
+  "title": "阿萬的日常醫學小知識 IG",
+  "url": "https://www.instagram.com/dr_r1sucks?igsh=NWx0dTVqN3FsaGxk",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A015",
+  "category": "官方 Tag",
+  "title": "#no萬here",
+  "url": null,
+  "isOfficial": true,
+  "notes": "二創作品Art Tag(跟動物朋友相關)",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A016",
+  "category": "非官方 Discord",
+  "title": "粉肝休閒中心 非官方粉絲Discord群（新的）",
+  "url": null,
+  "isOfficial": false,
+  "notes": "待確認：需徵得群主同意才能上連結，先不放連結",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A017",
+  "category": "非官方整理",
+  "title": "萬家箱口袋名單",
+  "url": "https://maps.app.goo.gl/37P5qSXEVAnZYUfd6?g_st=i",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作者\", \"name\": \"肝村粉肝\", \"url\": null}]"
+ },
+ {
+  "linkId": "A018",
+  "category": "官方帳號",
+  "title": "阿萬的日常醫學小知識 threads",
+  "url": "https://www.threads.com/@dr_r1sucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A019",
+  "category": "官方 Tag",
+  "title": "#萬人迷因",
+  "url": null,
+  "isOfficial": true,
+  "notes": "迷因相關Tag：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A020",
+  "category": "非官方整理",
+  "title": "BGM整理集中串",
+  "url": "https://www.plurk.com/p/3h5ms3awgg",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作者\", \"name\": \"信天翁(記者)\", \"url\": \"https://x.com/HekinoTake\"}]"
+ },
+ {
+  "linkId": "A021",
+  "category": "官方帳號",
+  "title": "住院醫師厭世專線 FB",
+  "url": "https://www.facebook.com/twResidencyMeme",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A022",
+  "category": "官方 Tag",
+  "title": "#烤肉萬家香",
+  "url": null,
+  "isOfficial": true,
+  "notes": "精華剪輯相關Tag：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A023",
+  "category": "非官方 Discord",
+  "title": "粉肝知識分享會",
+  "url": null,
+  "isOfficial": false,
+  "notes": "原始註解：是放群主原貼文",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A024",
+  "category": "非官方整理",
+  "title": "衛教單元整理",
+  "url": "https://www.plurk.com/p/3iu4wdc0hn",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作者\", \"name\": \"大燈\", \"url\": null}]"
+ },
+ {
+  "linkId": "A025",
+  "category": "官方帳號",
+  "title": "阿萬 噗浪",
+  "url": "https://www.plurk.com/u/drlifesucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A028",
+  "category": "官方帳號",
+  "title": "厭世醫師阿萬 Doctor R1 ch. ╴Youtube頻道",
+  "url": "https://www.youtube.com/@Dr.lifesucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A029",
+  "category": "官方 Tag",
+  "title": "#萬惡淵藪（18禁或敏感內容）",
+  "url": null,
+  "isOfficial": true,
+  "notes": "NSFW：NSFW：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A030",
+  "category": "非官方 Discord（地區性）",
+  "title": "非官方北部涼拌粉肝",
+  "url": "https://discord.gg/6uSExrDdEk",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A031",
+  "category": "非官方音效板",
+  "title": "音效板製作者",
+  "url": "https://x.com/nanbuchimaki/status/1970925046366687236",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A032",
+  "category": "官方帳號",
+  "title": "阿萬與動物朋友的 twitch VOD ╴Youtube副頻道",
+  "url": "https://www.youtube.com/@R1TwitchVOD",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A033",
+  "category": "非官方 Discord（地區性）",
+  "title": "南部非官方粉肝俱樂部",
+  "url": "https://x.com/hiyori_swr/status/2090007015309582690",
+  "isOfficial": false,
+  "notes": "公開備註：想加入請私訊群主",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A034",
+  "category": "非官方音效板",
+  "title": "阿萬與動物朋友按鈕 音效板初版",
+  "url": "https://soundboard-by-pinklivers.wasmer.app/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A035",
+  "category": "官方帳號",
+  "title": "厭世醫師阿萬 圖奇頻道",
+  "url": "https://www.twitch.tv/drlifesucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A036",
+  "category": "非官方 Discord（地區性）",
+  "title": "中部肝揪團",
+  "url": "https://discord.gg/HvC7W9WATr",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A037",
+  "category": "非官方音效板",
+  "title": "阿萬與動物朋友按鈕 音效板正式1.0",
+  "url": "https://pinkdoggy.github.io/soundboard/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A040",
+  "category": "官方網站",
+  "title": "Marshmallow 匿名棉花糖信箱",
+  "url": "https://marshmallow-qa.com/drlifesucks",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A041",
+  "category": "官方活動 Tag",
+  "title": "#邁哥看病啦",
+  "url": null,
+  "isOfficial": true,
+  "notes": "阿邁娃娃受傷(被迫害)紀錄：（新TAG）",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A042",
+  "category": "非官方 Discord（CP向）",
+  "title": "🐶🍊肝的同樂會",
+  "url": null,
+  "isOfficial": false,
+  "notes": "狗萬：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A044",
+  "category": "官方網站",
+  "title": "αβ世界資料庫",
+  "url": "https://www.drlifesucks.com/",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A045",
+  "category": "官方活動 Tag",
+  "title": "#邁哥受傷啦",
+  "url": null,
+  "isOfficial": true,
+  "notes": "阿邁娃娃受傷(被迫害)紀錄：（舊TAG）",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A046",
+  "category": "非官方 Discord（CP向）",
+  "title": "萬家箱-萬狗only",
+  "url": null,
+  "isOfficial": false,
+  "notes": "萬狗：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A047",
+  "category": "官方X貼文",
+  "title": "阿萬跟動物朋友的比例尺",
+  "url": "https://x.com/drlifesucks/status/1702301640320266624",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A048",
+  "category": "官方活動 Tag",
+  "title": "#已紡萬衣還是上個tag",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2.0新衣裝預測：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A049",
+  "category": "非官方 Discord（CP向）",
+  "title": "我才沒有喜歡ㄨㄨ",
+  "url": null,
+  "isOfficial": false,
+  "notes": "瓦萬瓦：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A051",
+  "category": "官方活動 Tag",
+  "title": "#萬衣是真的怎麼辦",
+  "url": null,
+  "isOfficial": true,
+  "notes": "3.0新衣裝預測：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A052",
+  "category": "非官方 Discord（CP向）",
+  "title": "你好我吃一口🥢",
+  "url": null,
+  "isOfficial": false,
+  "notes": "豹萬豹：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A054",
+  "category": "官方X貼文",
+  "title": "線上問診定義",
+  "url": "https://x.com/drlifesucks/status/1972279585418227977?s=46",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A055",
+  "category": "非官方 Discord（CP向）",
+  "title": "🦭在一起 甜的咪咪🐱",
+  "url": null,
+  "isOfficial": false,
+  "notes": "豹貓豹：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A056",
+  "category": "非官方遊戲",
+  "title": "阿萬與動物朋友 2048",
+  "url": "https://www.cesoid.com/2048?theme=QYcTTBAiGhzzHvCs",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"美術\", \"name\": \"是人\", \"url\": \"https://x.com/litigant2111\"}]"
+ },
+ {
+  "linkId": "A057",
+  "category": "官方生日 Tag",
+  "title": "#萬生節快樂2023",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2023年： 對應生日直播：L032",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A058",
+  "category": "非官方 Discord（CP向）",
+  "title": "剝橘子皮，喝橘子汁！",
+  "url": null,
+  "isOfficial": false,
+  "notes": "萬總受：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A059",
+  "category": "非官方遊戲",
+  "title": "蔬果遊戲",
+  "url": "https://nikaworx.com/R1HBD2026/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/NikaPinkLiver/status/2090445377292079140\"}, {\"role\": \"ED繪製\", \"name\": \"櫻散\", \"url\": \"https://x.com/20011029amanda\"}]"
+ },
+ {
+  "linkId": "A060",
+  "category": "官方生日 Tag",
+  "title": "#萬Der4Day2024",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2024年： 對應生日直播：L164",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A061",
+  "category": "官方生日 Tag",
+  "title": "#萬direction2024",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2024年： 對應生日直播：L164",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A063",
+  "category": "非官方遊戲",
+  "title": "三消遊戲",
+  "url": "https://nikaworx.com/R1Park/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/NikaPinkLiver/status/2090445377292079140\"}]"
+ },
+ {
+  "linkId": "A064",
+  "category": "官方生日 Tag",
+  "title": "#萬用生日卡2025",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2025年： 對應生日直播：L375",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A065",
+  "category": "官方活動 Tag",
+  "title": "#萬LightLinkCoffee",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2025年：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A066",
+  "category": "非官方 Discord（CP向）",
+  "title": "可愛教主萌萌的在右邊貓貓叫",
+  "url": "https://discord.gg/3cs8zcwUv",
+  "isOfficial": false,
+  "notes": "貓總受：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A067",
+  "category": "非官方遊戲",
+  "title": "Matsuko吃到飽",
+  "url": "https://matsuko-food.vercel.app/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作、美術\", \"name\": \"庚\", \"url\": \"https://x.com/cj63936/status/2090740706755387829\"}]"
+ },
+ {
+  "linkId": "A068",
+  "category": "官方帳號",
+  "title": "Dr.Matsuko IG",
+  "url": "https://www.instagram.com/dr.matsuko/",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A069",
+  "category": "官方生日 Tag",
+  "title": "#萬用生日卡2026",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2026年： 對應生日直播：L612",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A070",
+  "category": "官方活動 Tag",
+  "title": "#萬LightLinkCoffee",
+  "url": null,
+  "isOfficial": true,
+  "notes": "2026年：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A071",
+  "category": "非官方 Discord（CP向）",
+  "title": "👻鬼王天下左群",
+  "url": "https://discord.gg/yc7c7x9xJ4",
+  "isOfficial": false,
+  "notes": "瓦總攻：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A072",
+  "category": "非官方遊戲",
+  "title": "萬家箱版本「略老DOKU」",
+  "url": "https://lueolao-doku.pages.dev/",
+  "isOfficial": false,
+  "notes": null,
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作\", \"name\": \"泡\", \"url\": \"https://www.plurk.com/p/3jer1c0qrc\"}, {\"role\": \"插圖\", \"name\": \"律明\", \"url\": null}]"
+ },
+ {
+  "linkId": "A073",
+  "category": "官方帳號",
+  "title": "Dr.Matsuko threads",
+  "url": "https://www.threads.com/@dr.matsuko",
+  "isOfficial": true,
+  "notes": null,
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A074",
+  "category": "非官方 Discord（CP向）",
+  "title": "鬼王降臨👑",
+  "url": null,
+  "isOfficial": false,
+  "notes": "瓦總攻：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A075",
+  "category": "官方生日 Tag",
+  "title": "#最棒的Matsuko",
+  "url": null,
+  "isOfficial": true,
+  "notes": "Matsuko，2025年08月25日： 對應生日直播：L459",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A076",
+  "category": "官方生日 Tag",
+  "title": "#我們的豹誕日",
+  "url": null,
+  "isOfficial": true,
+  "notes": "豹子頭，2025年09月12日： 對應生日直播：L477",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A078",
+  "category": "官方生日 Tag",
+  "title": "#真的有必要對瓦哈那麼好嗎",
+  "url": null,
+  "isOfficial": true,
+  "notes": "瓦哈，2025年12月21日： 對應生日直播：L550",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A079",
+  "category": "非官方 Discord（CB向）",
+  "title": "三兄弟必有粉肝隨",
+  "url": null,
+  "isOfficial": false,
+  "notes": "雞瓦貓三兄弟：",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A080",
+  "category": "官方生日 Tag",
+  "title": "#這是什麼day喵嗚",
+  "url": null,
+  "isOfficial": true,
+  "notes": "貓下去，2026年02月28日： 對應生日直播：L588",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A081",
+  "category": "官方生日 Tag",
+  "title": "#金牌獒成pro辛苦了讚生日快樂2026",
+  "url": null,
+  "isOfficial": true,
+  "notes": "Matsuko，2026年08月25日： 對應生日直播：L717",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A082",
+  "category": "官方生日 Tag",
+  "title": "#豹告經理我生日2026",
+  "url": null,
+  "isOfficial": true,
+  "notes": "豹子頭，2026年09月12日： 對應生日直播：L728",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A083",
+  "category": "官方生日 Tag",
+  "title": "#2026滿分男但是瓦哈",
+  "url": null,
+  "isOfficial": true,
+  "notes": "瓦哈，2026年12月21日： 對應生日直播：L787",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A084",
+  "category": "社群規範",
+  "title": "官方與社群規範重點資訊更新",
+  "url": "https://www.youtube.com/live/rLHljuYMbm0",
+  "isOfficial": true,
+  "notes": "對應直播：L492（2025-09-26）；2026-12-16 使用者指定新增小標，置於官方 Tag 上方",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A085",
+  "category": "非官方遊戲",
+  "title": "天外騎雞",
+  "url": "https://nikaworx.com/fanart/DGUP/",
+  "isOfficial": false,
+  "notes": "2026-12-22 使用者新增",
+  "isVisible": true,
+  "credits": "[{\"role\": \"製作、美術\", \"name\": \"Nika\", \"url\": \"https://x.com/NikaPinkLiver/status/2135342060400230602\"}]"
+ },
+ {
+  "linkId": "A086",
+  "category": "社群規範",
+  "title": "【社群規範補充說明】2026年11月",
+  "url": "https://x.com/drlifesucks/status/2118721971127021990",
+  "isOfficial": true,
+  "notes": "2026-12-24 使用者指定新增",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A087",
+  "category": "社群規範",
+  "title": "社群規範說明",
+  "url": "https://www.youtube.com/watch?v=zQ2OoufsALo&t=898s",
+  "isOfficial": true,
+  "notes": "對應直播：L762（2026-11-08《異病偵探》EP1）14:58 社群規範說明；社群規範第二個直播",
+  "isVisible": true,
+  "credits": null
+ },
+ {
+  "linkId": "A088",
+  "category": "官方 Tag",
+  "title": "#豹娃看病啦",
+  "url": null,
+  "isOfficial": true,
+  "notes": "豹娃受傷(被迫害)紀錄",
+  "isVisible": true,
+  "credits": null
+ }
 ]
